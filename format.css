@@ -1,0 +1,24 @@
+body{
+    font-family: ARIAL;
+    background-color: #f9f9f9;
+    margin: 0;
+}
+header , footer{
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+nav{
+    background: #333;
+    padding: 10px;
+    text-align: center;
+}
+nav a{
+    color: white;
+    margin: 10px;
+    text-decoration: none;
+}
+main{
+    padding: 20px;
+}
